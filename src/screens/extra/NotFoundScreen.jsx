@@ -7,7 +7,7 @@ export default function NotFoundScreen() {
         404.
       </h1>
       <p className="text-[length:var(--text-body)] text-[var(--color-blackish)] opacity-50">
-        This page doesn't exist.
+        This page doesn't exist yet.
       </p>
       <Link
         to="/"
